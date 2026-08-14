@@ -1,0 +1,92 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1e3d59;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0;
+    border-bottom: 5px solid #ff6e40;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Post do Blog */
+.post {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+    color: #1e3d59;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.post .meta {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.post h3 {
+    color: #ff6e40;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.post p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+blockquote {
+    background: #f9f9f9;
+    border-left: 5px solid #1e3d59;
+    margin: 20px 0;
+    padding: 15px;
+    font-style: italic;
+    color: #555;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background-color: #1e3d59;
+    color: white;
+    font-size: 0.9rem;
+}
